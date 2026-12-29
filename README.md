@@ -5,6 +5,8 @@
 [![MCP](https://img.shields.io/badge/MCP-server-2563eb)](https://modelcontextprotocol.io)
 [![33 tools](https://img.shields.io/badge/tools-33-ff0055)](#tools)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kleaphq-cli-782c94fc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kleaphq-cli-782c94fc)
+
 
 > **Your agent builds. Kleap ships it live.**
 > Let any AI agent — Claude, ChatGPT, Cursor, or a bash-tool agent like Claude
